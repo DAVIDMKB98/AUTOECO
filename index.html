@@ -1,0 +1,1729 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AUTOÉCOLE ESMICOM - Devenez conducteur professionnel à Kinshasa</title>
+    <meta name="description" content="Auto-école agréée à Kinshasa offrant des formations de conduite accélérées, normales et recyclage. Obtenez votre permis biométrique rapidement.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Reset & Base Styles */
+        :root {
+            --primary: #0056b3;
+            --secondary: #d52b1e;
+            --accent: #ffcc00;
+            --light: #ffffff;
+            --dark: #333333;
+            --gray: #f5f5f5;
+            --transition: all 0.3s ease;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--dark);
+            background-color: var(--light);
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4 {
+            margin-bottom: 1rem;
+            line-height: 1.2;
+        }
+
+        h1 { font-size: 2.5rem; }
+        h2 { font-size: 2rem; }
+        h3 { font-size: 1.75rem; }
+        h4 { font-size: 1.5rem; }
+
+        p { margin-bottom: 1rem; }
+
+        a {
+            text-decoration: none;
+            color: var(--primary);
+            transition: var(--transition);
+        }
+
+        a:hover { color: var(--secondary); }
+
+        img {
+            max-width: 100%;
+            height: auto;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 0.8rem 1.8rem;
+            background-color: var(--primary);
+            color: var(--light);
+            border: none;
+            border-radius: 50px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .btn:hover {
+            background-color: var(--secondary);
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .btn-secondary {
+            background-color: var(--secondary);
+        }
+
+        .btn-secondary:hover {
+            background-color: var(--primary);
+        }
+
+        .section {
+            padding: 5rem 0;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 3rem;
+            position: relative;
+            color: var(--primary);
+        }
+
+        .section-title:after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 4px;
+            background-color: var(--secondary);
+            margin: 1rem auto;
+        }
+
+        .text-center { text-align: center; }
+        .text-primary { color: var(--primary); }
+        .text-secondary { color: var(--secondary); }
+
+        /* Header & Navigation */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            background-color: rgba(255, 255, 255, 0.95);
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            transition: var(--transition);
+        }
+
+        header.scrolled {
+            background-color: rgba(255, 255, 255, 0.98);
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.5rem 0;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo img {
+            height: 50px;
+            margin-right: 1rem;
+        }
+
+        .logo-text h1 {
+            font-size: 1.5rem;
+            margin-bottom: 0;
+            color: var(--primary);
+        }
+
+        .logo-text span {
+            font-size: 0.8rem;
+            color: var(--secondary);
+            display: block;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+        }
+
+        .nav-links li {
+            margin-left: 2rem;
+        }
+
+        .nav-links a {
+            color: var(--dark);
+            font-weight: 600;
+            position: relative;
+        }
+
+        .nav-links a:after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--secondary);
+            transition: var(--transition);
+        }
+
+        .nav-links a:hover:after {
+            width: 100%;
+        }
+
+        .hamburger {
+            display: none;
+            cursor: pointer;
+        }
+
+        .hamburger div {
+            width: 25px;
+            height: 3px;
+            background-color: var(--dark);
+            margin: 5px;
+            transition: var(--transition);
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(0, 86, 179, 0.7), rgba(213, 43, 30, 0.7)), 
+                        url('https://i.postimg.cc/bvFT2SJq/Whats-App-Image-2025-08-10-21-30-11-dd28a787.jpg') no-repeat center center/cover;
+            display: flex;
+            align-items: center;
+            text-align: center;
+            color: var(--light);
+            padding-top: 80px;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1.5rem;
+            text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
+        }
+
+        .hero-btns {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+        }
+
+        /* About Section */
+        .about {
+            background-color: var(--gray);
+        }
+
+        .about-content {
+            display: flex;
+            align-items: center;
+            gap: 3rem;
+        }
+
+        .about-img {
+            flex: 1;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .about-text {
+            flex: 1;
+        }
+
+        .about-text h2 {
+            color: var(--primary);
+        }
+
+        .director-card {
+            background-color: var(--light);
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            margin-top: 2rem;
+            border-left: 4px solid var(--secondary);
+        }
+        
+        .director-info img {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-right: 20px;
+            border: 3px solid var(--primary);
+        }
+
+        /* Courses Section */
+        .courses-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .course-card {
+            background-color: var(--light);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: var(--transition);
+        }
+
+        .course-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+        }
+
+        .course-img {
+            height: 200px;
+            overflow: hidden;
+        }
+
+        .course-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+
+        .course-card:hover .course-img img {
+            transform: scale(1.1);
+        }
+
+        .course-info {
+            padding: 1.5rem;
+        }
+
+        .course-info h3 {
+            color: var(--primary);
+        }
+
+        .course-duration {
+            display: flex;
+            align-items: center;
+            color: var(--secondary);
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+
+        .course-duration i {
+            margin-right: 0.5rem;
+        }
+
+        /* License Section */
+        .license {
+            background: linear-gradient(rgba(0, 86, 179, 0.9), rgba(0, 86, 179, 0.9)), 
+                        url('https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80') no-repeat center center/cover;
+            color: var(--light);
+            text-align: center;
+        }
+
+        .license h2 {
+            color: var(--light);
+        }
+
+        .license p {
+            max-width: 800px;
+            margin: 0 auto 2rem;
+        }
+
+        /* Process Section */
+        .process-steps {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            margin-top: 3rem;
+        }
+
+        .step {
+            flex: 1;
+            min-width: 200px;
+            margin: 0 1rem 2rem;
+            text-align: center;
+            position: relative;
+        }
+
+        .step-number {
+            width: 60px;
+            height: 60px;
+            background-color: var(--primary);
+            color: var(--light);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin: 0 auto 1rem;
+        }
+
+        .step:not(:last-child):after {
+            content: '';
+            position: absolute;
+            top: 30px;
+            left: calc(100% - 30px);
+            width: calc(100% - 60px);
+            height: 2px;
+            background-color: var(--primary);
+            z-index: -1;
+        }
+
+        .learning-methods {
+            background-color: var(--gray);
+            padding: 3rem;
+            border-radius: 10px;
+            margin-top: 3rem;
+        }
+
+        .method {
+            margin-bottom: 2rem;
+        }
+
+        .method h4 {
+            color: var(--primary);
+            display: flex;
+            align-items: center;
+        }
+
+        .method h4 i {
+            margin-right: 0.5rem;
+            color: var(--secondary);
+        }
+
+        /* Gallery Section */
+        .gallery {
+            background-color: var(--gray);
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 1rem;
+        }
+
+        .gallery-item {
+            position: relative;
+            overflow: hidden;
+            border-radius: 8px;
+            height: 250px;
+            cursor: pointer;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.1);
+        }
+
+        .gallery-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 86, 179, 0.7);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            transition: var(--transition);
+        }
+
+        .gallery-item:hover .gallery-overlay {
+            opacity: 1;
+        }
+
+        .gallery-overlay i {
+            color: var(--light);
+            font-size: 2rem;
+        }
+
+        /* Testimonials Section */
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .testimonial-card {
+            background-color: var(--light);
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            position: relative;
+        }
+
+        .testimonial-card:before {
+            content: '"';
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            font-size: 5rem;
+            color: rgba(0, 86, 179, 0.1);
+            font-family: Georgia, serif;
+            line-height: 1;
+        }
+
+        .testimonial-content {
+            position: relative;
+            z-index: 1;
+            margin-bottom: 1.5rem;
+        }
+
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+        }
+
+        .testimonial-author img {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-right: 1rem;
+        }
+
+        .author-info h4 {
+            margin-bottom: 0.2rem;
+            color: var(--primary);
+        }
+
+        .stars {
+            color: var(--accent);
+            margin-bottom: 0.2rem;
+        }
+
+        /* Blog Section */
+        .blog-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .blog-card {
+            background-color: var(--light);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: var(--transition);
+        }
+
+        .blog-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+        }
+
+        .blog-img {
+            height: 200px;
+            overflow: hidden;
+        }
+
+        .blog-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+
+        .blog-card:hover .blog-img img {
+            transform: scale(1.1);
+        }
+
+        .blog-info {
+            padding: 1.5rem;
+        }
+
+        .blog-info h3 {
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+        }
+
+        .blog-meta {
+            display: flex;
+            align-items: center;
+            color: #777;
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+        }
+
+        .blog-meta span {
+            display: flex;
+            align-items: center;
+            margin-right: 1rem;
+        }
+
+        .blog-meta i {
+            margin-right: 0.3rem;
+            color: var(--secondary);
+        }
+
+        /* Contact Section */
+        .contact-container {
+            display: flex;
+            gap: 3rem;
+            flex-wrap: wrap;
+        }
+
+        .contact-info {
+            flex: 1;
+            min-width: 300px;
+        }
+
+        .contact-card {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 2rem;
+        }
+
+        .contact-icon {
+            width: 50px;
+            height: 50px;
+            background-color: var(--primary);
+            color: var(--light);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            margin-right: 1rem;
+            flex-shrink: 0;
+        }
+
+        .contact-text h3 {
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+        }
+
+        .contact-form {
+            flex: 1;
+            min-width: 300px;
+            background-color: var(--light);
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 0.8rem 1rem;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-family: inherit;
+            transition: var(--transition);
+        }
+
+        .form-control:focus {
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(0, 86, 179, 0.1);
+        }
+
+        textarea.form-control {
+            min-height: 150px;
+            resize: vertical;
+        }
+
+        .map {
+            width: 100%;
+            height: 400px;
+            border-radius: 10px;
+            overflow: hidden;
+            margin-top: 3rem;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .map iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        /* Locations Section */
+        .locations-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .location-card {
+            background-color: var(--light);
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            border-left: 4px solid var(--secondary);
+        }
+
+        .location-card h3 {
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+
+        .location-card p {
+            margin-bottom: 0.5rem;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--dark);
+            color: var(--light);
+            padding: 5rem 0 2rem;
+        }
+
+        .footer-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 3rem;
+            margin-bottom: 3rem;
+        }
+
+        .footer-col h3 {
+            color: var(--light);
+            margin-bottom: 1.5rem;
+            position: relative;
+        }
+
+        .footer-col h3:after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 0;
+            width: 50px;
+            height: 2px;
+            background-color: var(--secondary);
+        }
+
+        .footer-col ul {
+            list-style: none;
+        }
+
+        .footer-col li {
+            margin-bottom: 0.8rem;
+        }
+
+        .footer-col a {
+            color: #bbb;
+            transition: var(--transition);
+        }
+
+        .footer-col a:hover {
+            color: var(--light);
+            padding-left: 5px;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 1rem;
+        }
+
+        .social-links a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            color: var(--light);
+            transition: var(--transition);
+        }
+
+        .social-links a:hover {
+            background-color: var(--secondary);
+            transform: translateY(-3px);
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: #bbb;
+            font-size: 0.9rem;
+        }
+
+        /* WhatsApp Button */
+        .whatsapp-btn {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            width: 60px;
+            height: 60px;
+            background-color: #25D366;
+            color: var(--light);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.8rem;
+            box-shadow: 0 5px 20px rgba(37, 211, 102, 0.3);
+            z-index: 999;
+            transition: var(--transition);
+            animation: pulse 2s infinite;
+        }
+
+        .whatsapp-btn:hover {
+            transform: scale(1.1);
+            box-shadow: 0 8px 25px rgba(37, 211, 102, 0.4);
+        }
+
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); }
+            70% { box-shadow: 0 0 0 15px rgba(37, 211, 102, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+        }
+
+        /* Back to Top Button */
+        .back-to-top {
+            position: fixed;
+            bottom: 6rem;
+            right: 2rem;
+            width: 50px;
+            height: 50px;
+            background-color: var(--primary);
+            color: var(--light);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            z-index: 998;
+            opacity: 0;
+            visibility: hidden;
+            transition: var(--transition);
+        }
+
+        .back-to-top.active {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .back-to-top:hover {
+            background-color: var(--secondary);
+            transform: translateY(-3px);
+        }
+
+        /* Modal */
+        .modal {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.8);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 1001;
+            opacity: 0;
+            visibility: hidden;
+            transition: var(--transition);
+        }
+
+        .modal.open {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .modal-content {
+            position: relative;
+            max-width: 800px;
+            max-height: 90vh;
+            background-color: var(--light);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .modal-img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+        }
+
+        .close-modal {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            width: 40px;
+            height: 40px;
+            background-color: var(--secondary);
+            color: var(--light);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            cursor: pointer;
+            z-index: 1;
+        }
+
+        /* Responsive Styles */
+        @media (max-width: 992px) {
+            .about-content {
+                flex-direction: column;
+            }
+            
+            .about-img {
+                width: 100%;
+            }
+            
+            .step:not(:last-child):after {
+                display: none;
+            }
+            
+            .process-steps {
+                justify-content: center;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .nav-links {
+                position: fixed;
+                top: 80px;
+                left: -100%;
+                width: 100%;
+                height: calc(100vh - 80px);
+                background-color: var(--light);
+                flex-direction: column;
+                align-items: center;
+                justify-content: flex-start;
+                padding-top: 3rem;
+                transition: var(--transition);
+            }
+            
+            .nav-links.active {
+                left: 0;
+            }
+            
+            .nav-links li {
+                margin: 1rem 0;
+            }
+            
+            .hamburger {
+                display: block;
+            }
+            
+            .hamburger.active div:nth-child(1) {
+                transform: rotate(-45deg) translate(-5px, 6px);
+            }
+            
+            .hamburger.active div:nth-child(2) {
+                opacity: 0;
+            }
+            
+            .hamburger.active div:nth-child(3) {
+                transform: rotate(45deg) translate(-5px, -6px);
+            }
+            
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            
+            .hero-btns {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .btn {
+                width: 100%;
+                max-width: 300px;
+                margin-bottom: 1rem;
+            }
+            
+            .section {
+                padding: 3rem 0;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+            
+            .hero p {
+                font-size: 1rem;
+            }
+            
+            .logo-text h1 {
+                font-size: 1.2rem;
+            }
+            
+            .section-title {
+                font-size: 1.8rem;
+            }
+            
+            .contact-container {
+                flex-direction: column;
+            }
+            
+            .contact-info, .contact-form {
+                min-width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header id="header">
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo">
+                    <img src="photo/LOGO.jpg" alt="AutoÉcole ESMICOM Logo">
+                    <div class="logo-text">
+                       
+                    </div>
+                </div>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#home">Accueil</a></li>
+                    <li><a href="#about">À propos</a></li>
+                    <li><a href="#courses">Formations</a></li>
+                    <li><a href="#license">Brevet</a></li>
+                    <li><a href="#process">Processus</a></li>
+                    <li><a href="#gallery">Galerie</a></li>
+                    <li><a href="#testimonials">Témoignages</a></li>
+                    <li><a href="#blog">Conseils</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <div class="hamburger" id="hamburger">
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Devenez conducteur professionnel avec confiance</h1>
+                <p>Formations de qualité à Kinshasa pour obtenir votre permis de conduire biométrique rapidement et efficacement.</p>
+                <div class="hero-btns">
+                    <a href="#contact" class="btn">Inscrivez-vous aujourd'hui</a>
+                    <a href="#courses" class="btn btn-secondary">Nos formations</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+        <div class="container">
+            <h2 class="section-title">À propos de ESMICOM</h2>
+            <div class="about-content">
+                <div class="about-img">
+                    <img src="photo/LOGO.jpg" alt="Auto-école ESMICOM">
+                </div>
+                <div class="about-text">
+                    <p>L'Auto-école ESMICOM est un établissement agréé par le Ministère des Transports de la RDC, spécialisé dans la formation des conducteurs professionnels.</p>
+                    <p>Notre mission est de former des conducteurs responsables, compétents et respectueux du code de la route, contribuant ainsi à la réduction des accidents routiers à Kinshasa et dans toute la RDC.</p>
+                    <p>Nous offrons des formations adaptées à tous les niveaux, des débutants complets aux conducteurs expérimentés souhaitant se recycler.</p>
+                    
+              <div class="director-message">
+                        <p>"Chez ESMICOM, nous croyons que chaque conducteur a le potentiel d'exceller. Notre approche pédagogique moderne combinant simulateurs de conduite et pratique sur route garantit une formation complète et efficace."</p>
+                        <div class="director-info">
+                            <img src="photo/dg.jpg" alt="Directeur ESMICOM">
+                            <div class="director-details">
+                                <h4>M. Hervé MABOTI BASANA</h4>
+                                <p>Directeur Fondateur</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section class="section" id="courses">
+        <div class="container">
+            <h2 class="section-title">Nos Formations</h2>
+            <div class="courses-grid">
+                <div class="course-card">
+                    <div class="course-img">
+                        <img src="photo/ACCELER.png" alt="Conduite accélérée">
+                    </div>
+                    <div class="course-info">
+                        <h3>Conduite auto accélérée</h3>
+                        <div class="course-duration">
+                            <i class="fas fa-clock"></i>
+                            <span>Durée: 2.5 semaines</span>
+                        </div>
+                        <p>Formation intensive pour ceux qui souhaitent obtenir leur permis rapidement avec un programme condensé et personnalisé.</p>
+                        <a href="#contact" class="btn">S'inscrire</a>
+                    </div>
+                </div>
+                
+                <div class="course-card">
+                    <div class="course-img">
+                        <img src="photo/NORMAL.png" alt="Conduite normale">
+                    </div>
+                    <div class="course-info">
+                        <h3>Conduite auto normale</h3>
+                        <div class="course-duration">
+                            <i class="fas fa-clock"></i>
+                            <span>Durée: 1 mois</span>
+                        </div>
+                        <p>Programme complet de formation à la conduite automobile avec un rythme adapté à la plupart des apprenants.</p>
+                        <a href="#contact" class="btn">S'inscrire</a>
+                    </div>
+                </div>
+                
+                <div class="course-card">
+                    <div class="course-img">
+                        <img src="photo/recy.png" alt="Recyclage conduite">
+                    </div>
+                    <div class="course-info">
+                        <h3>Recyclage conduite auto</h3>
+                        <div class="course-duration">
+                            <i class="fas fa-clock"></i>
+                            <span>Durée: 1 semaine</span>
+                        </div>
+                        <p>Perfectionnement pour conducteurs expérimentés souhaitant actualiser leurs connaissances et compétences.</p>
+                        <a href="#contact" class="btn">S'inscrire</a>
+                    </div>
+                </div>
+                
+                <div class="course-card">
+                    <div class="course-img">
+                        <img src="photo/code.png" alt="Sécurité routière">
+                    </div>
+                    <div class="course-info">
+                        <h3>Sécurité routière et Code de la route</h3>
+                        <div class="course-duration">
+                            <i class="fas fa-clock"></i>
+                            <span>Durée: 1 semaine</span>
+                        </div>
+                        <p>Formation théorique approfondie sur les règles de circulation et les bonnes pratiques de sécurité routière.</p>
+                        <a href="#contact" class="btn">S'inscrire</a>
+                    </div>
+                </div>
+                
+                <div class="course-card">
+                    <div class="course-img">
+                        <img src="photo/entretien-auto.jpg" alt="Entretien automobile">
+                    </div>
+                    <div class="course-info">
+                        <h3>Entretien automobile</h3>
+                        <div class="course-duration">
+                            <i class="fas fa-clock"></i>
+                            <span>Durée: 4 jours</span>
+                        </div>
+                        <p>Apprenez les bases de l'entretien automobile pour maintenir votre véhicule en bon état de fonctionnement.</p>
+                        <a href="#contact" class="btn">S'inscrire</a>
+                    </div>
+                </div>
+                
+                <div class="course-card">
+                    <div class="course-img">
+                        <img src="photo/diano.jpg" alt="Diagnostic électronique">
+                    </div>
+                    <div class="course-info">
+                        <h3>Diagnostic Electronique Automobile</h3>
+                        <div class="course-duration">
+                            <i class="fas fa-clock"></i>
+                            <span>Durée: 2 semaines</span>
+                        </div>
+                        <p>Formation spécialisée sur les systèmes électroniques des véhicules modernes et leur diagnostic.</p>
+                        <a href="#contact" class="btn">S'inscrire</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- License Section -->
+    <section class="section license" id="license">
+        <div class="container">
+            <h2 class="section-title">OBTENEZ RAPIDEMENT VOTRE BREVET DE FIN DE FORMATION</h2>
+            <p>REQUIS POUR L'OBTENTION DE VOTRE PERMIS DE CONDUIRE BIOMETRIQUE VALIDE A CE JOUR.</p>
+            <a href="#contact" class="btn btn-secondary">Commencez maintenant</a>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="section" id="process">
+        <div class="container">
+            <h2 class="section-title">COMMENT OBTENIR SON PERMIS DE CONDUIRE?</h2>
+            <p class="text-center">Agréée par le Ministère de Transport suivant l'arrêté N°SC/57/CAB/MBP-TVC/FM/BD/Du 15/11/2021 portant agreement de l'auto-école ; l'auto-école ESMICOM décerne à tout apprenant qui a suivi sa formation un Brevet de Fin de formation requis obligatoirement pour l'obtention du Permis de conduire Biométrique valide à ce jour.</p>
+            
+            <div class="process-steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h4>Inscription</h4>
+                    <p>Remplissez le formulaire d'inscription et fournissez les documents requis</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h4>Formation théorique</h4>
+                    <p>Apprentissage du code de la route et des règles de sécurité</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h4>Simulateur</h4>
+                    <p>3 séances sur simulateur pour maîtriser les bases</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <h4>Conduite pratique</h4>
+                    <p>Leçons de conduite avec instructeur en véhicule à double commande</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">5</div>
+                    <h4>Examen final</h4>
+                    <p>Passage du test théorique et pratique</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">6</div>
+                    <h4>Brevet</h4>
+                    <p>Obtention du brevet de fin de formation</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">7</div>
+                    <h4>Permis biométrique</h4>
+                    <p>Demande du permis de conduire biométrique</p>
+                </div>
+            </div>
+            
+            <div class="learning-methods">
+                <h3 class="text-center">APPRENTISSAGE EN TOUTE SECURITE</h3>
+                <p class="text-center">L'Auto-école ESMICOM sécurise votre vie, celle de votre conjoint(e) ou celle de vos grands enfants en leur assurant une formation 100% pratique, rapide, sécurisée et confortable à partir de :</p>
+                
+                <div class="method">
+                    <h4><i class="fas fa-desktop"></i> Nos simulateurs</h4>
+                    <p>Conduite auto assistée par ordinateur. Un module sur la conduite auto assistée par ordinateur (simulateur) est exigé pour tout candidat débutant; ce module prend en compte les principales difficultés des débutants à savoir : La Maitrise de volant et du code de la route, La gestion de la vitesse, L'observation de l'environnement, etc.</p>
+                </div>
+                
+                <div class="method">
+                    <h4><i class="fas fa-car"></i> Nos véhicules à double commande</h4>
+                    <p>Apprentissage en conditions réelles avec un instructeur à vos côtés pour garantir votre sécurité.</p>
+                </div>
+                
+                <div class="method">
+                    <h4><i class="fas fa-road"></i> Protocoles Excursion d'apprentissage</h4>
+                    <p>Long trajet Auto-école Excursion pour la maitrise du volant, contrôle de vitesse, croisement des véhicules, etc. N.B: les apprenants du Recyclage sont libres de participer aux protocoles.</p>
+                </div>
+                
+                <p><strong>DEBUT DES COURS :</strong> La formation sur la conduite auto proprement dite débute après les trois premières séances du module pré requis sur simulateur.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="section gallery" id="gallery">
+        <div class="container">
+            <h2 class="section-title">Notre Galerie</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item" onclick="openModal('https://i.ibb.co/ymvYsbwh/dg.jpg')">
+                    <img src="photo/dg.jpg" alt="Cours de conduite">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item" onclick="openModal('https://i.ibb.co/ymCvv43H/coll.jpg')">
+                    <img src="photo/coll.jpg" alt="Véhicule d'auto-école">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item" onclick="openModal('https://i.ibb.co/Q7GBz9Sg/auto.jpg')">
+                    <img src="photo/auto.jpg" alt="Salle de cours">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item" onclick="openModal('https://i.ibb.co/HTjfGk0r/eva.jpg')">
+                    <img src="photo/eva.jpg" alt="Leçon de conduite">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item" onclick="openModal('https://i.ibb.co/vvdsgwQh/student.jpg')">
+                    <img src="photo/student.jpg" alt="Instructeur et élève">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item" onclick="openModal('https://i.ibb.co/V0JmFmKj/didier.jpg')">
+                    <img src="photo/didier.jpg" alt="Diagnostic automobile">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item" onclick="openModal('https://i.ibb.co/pvfY1JqN/cert.jpg')">
+                    <img src="photo/cert.jpg" alt="Entretien voiture">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item" onclick="openModal('https://i.ibb.co/pvfY1JqN/cert.jpg')">
+                    <img src="photo/stufe.jpg" alt="Entretien voiture">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item" onclick="openModal('https://i.ibb.co/pvfY1JqN/cert.jpg')">
+                    <img src="photo/stu.jpg" alt="Entretien voiture">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item" onclick="openModal('https://i.ibb.co/mCfSVQV0/saint.jpg')">
+                    <img src="photo/saint.jpg" alt="Entretien voiture">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item" onclick="openModal('https://i.ibb.co/FL73QVD0/groupe.jpg')">
+                    <img src="photo/groupe.jpg" alt="Entretien voiture">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item" onclick="openModal('https://i.ibb.co/8DGDzSbB/sti.png')">
+                    <img src="photo/sti.png">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section" id="testimonials">
+        <div class="container">
+            <h2 class="section-title">Témoignages de nos élèves</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>J'ai obtenu mon permis en seulement 3 semaines grâce à la formation accélérée. Les instructeurs sont très professionnels et patients. Je recommande vivement ESMICOM!</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="photo/stufe.jpg" alt="Sarah K.">
+                        <div class="author-info">
+                            <h4>Sarah K.</h4>
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span>Formation accélérée</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>Le simulateur m'a beaucoup aidé à prendre confiance avant de passer à la conduite réelle. Excellent investissement pour mon avenir.</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="photo/stu.jpg" alt="David M.">
+                        <div class="author-info">
+                            <h4>David M.</h4>
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <span>Formation normale</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>Après 10 ans sans conduire, le cours de recyclage m'a remis à niveau rapidement. Maintenant, je me sens en confiance pour reprendre le volant.</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="" alt="Grace T.">
+                        <div class="author-info">
+                            <h4>Grace T.</h4>
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span>Recyclage conduite</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section class="section" id="blog">
+        <div class="container">
+            <h2 class="section-title">Conseils & Actualités</h2>
+            <div class="blog-grid">
+                <div class="blog-card">
+                    <div class="blog-img">
+                        <img src="photo/erreur.png" alt="Conseils conduite">
+                    </div>
+                    <div class="blog-info">
+                        <div class="blog-meta">
+                            <span><i class="far fa-calendar-alt"></i> 15 Juin 2025</span>
+                            <span><i class="far fa-user"></i> Par Instructeur</span>
+                        </div>
+                        <h3>5 Erreurs courantes des nouveaux conducteurs à éviter</h3>
+                        <p>Découvrez les pièges les plus fréquents qui guettent les nouveaux conducteurs et comment les éviter pour une conduite plus sûre.</p>
+                        <a href="#" class="btn">Lire plus</a>
+                    </div>
+                </div>
+                
+                <div class="blog-card">
+                    <div class="blog-img">
+                        <img src="photo/felix.jpg" alt="Nouveaux règlements">
+                    </div>
+                    <div class="blog-info">
+                        <div class="blog-meta">
+                            <span><i class="far fa-calendar-alt"></i> 2 Juin 2025</span>
+                            <span><i class="far fa-user"></i> Par Directeur</span>
+                        </div>
+                        <h3>Nouveaux règlements du permis de conduire en RDC en 2023</h3>
+                        <p>Tout ce que vous devez savoir sur les dernières modifications apportées à la réglementation du permis de conduire biométrique.</p>
+                        <a href="#" class="btn">Lire plus</a>
+                    </div>
+                </div>
+                
+                <div class="blog-card">
+                    <div class="blog-img">
+                        <img src="photo/base.jpeg" alt="Entretien voiture">
+                    </div>
+                    <div class="blog-info">
+                        <div class="blog-meta">
+                            <span><i class="far fa-calendar-alt"></i> 20 Mai 2025</span>
+                            <span><i class="far fa-user"></i> Par Mécanicien</span>
+                        </div>
+                        <h3>L'entretien automobile de base que tout conducteur devrait connaître</h3>
+                        <p>Apprenez les vérifications essentielles à faire régulièrement sur votre véhicule pour prévenir les pannes et assurer votre sécurité.</p>
+                        <a href="#" class="btn">Lire plus</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+        <div class="container">
+            <h2 class="section-title">Contactez-nous</h2>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h3>Nos sites de formation à Kinshasa</h3>
+                            <p><strong>SITE 1 : EMMHEST SAINT RAPHAEL</strong><br>
+                            N°1. Concession Saint Raphael, Petit Boulevard LUMUMBA (dans l'enceinte de l'EMMHEST) 1ere Rue LIMETE Résidentiel.</p>
+                            
+                            <p><strong>SITE II: EMMHEST UPN / NGALIEMA</strong><br>
+                            Route de Matadi N°265, Q/UPN Commune de NGALIEMA en face de...</p>
+                            
+                            <p><strong>SITE III: TRIANGLE /CITE VERTE</strong><br>
+                            Avenue Route de Matadi n°, 01 Humeuble Shadary 1er niveau local 10 Cité Verte/ Mont NGAFULA Référence En face de la Station ENGEN</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone-alt"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h3>Téléphone</h3>
+                            <p><strong>SITE 1 :</strong> +243 89 12 12 668 / 898943310 / 976011902</p>
+                            <p><strong>SITE II:</strong> +243 970263563/ 898943310 / 843221090</p>
+                            <p><strong>SITE III:</strong> +243 816067767 / 898943310 / 991943867</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h3>Email</h3>
+                            <p>info@autoecole-esmicom.cd</p>
+                            <p>inscriptions@autoecole-esmicom.cd</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h3>Heures d'ouverture</h3>
+                            <p><strong>Lundi - Vendredi:</strong> 8h00 - 18h00</p>
+                            <p><strong>Samedi:</strong> 9h00 - 14h00</p>
+                            <p><strong>Dimanche:</strong> Fermé</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Nom complet</label>
+                            <input type="text" id="name" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Téléphone</label>
+                            <input type="tel" id="phone" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="course">Formation intéressée</label>
+                            <select id="course" class="form-control" required>
+                                <option value="">-- Sélectionnez --</option>
+                                <option value="acceleree">Conduite auto accélérée (2.5 semaines)</option>
+                                <option value="normale">Conduite auto normale (1 mois)</option>
+                                <option value="recyclage">Recyclage conduite auto (1 semaine)</option>
+                                <option value="securite">Sécurité routière et Code de la route (1 semaine)</option>
+                                <option value="entretien">Entretien automobile (4 jours)</option>
+                                <option value="diagnostic">Diagnostic Electronique Automobile (2 semaines)</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" class="form-control"></textarea>
+                        </div>
+                        <button type="submit" class="btn">Envoyer la demande</button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="map">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3987.382426639593!2d15.307758315330374!3d-4.322679146982453!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1a6a3394e2b5e5a3%3A0x1a2b9b9b9b9b9b9b!2sKinshasa%2C%20R%C3%A9publique%20d%C3%A9mocratique%20du%20Congo!5e0!3m2!1sfr!2sfr!4v1623345678901!5m2!1sfr!2sfr" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-col">
+                    <h3>AUTOÉCOLE ESMICOM</h3>
+                    <p>Formation de conducteurs professionnels à Kinshasa depuis 2015. Agréée par le Ministère des Transports de la RDC.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Liens rapides</h3>
+                    <ul>
+                        <li><a href="#home">Accueil</a></li>
+                        <li><a href="#about">À propos</a></li>
+                        <li><a href="#courses">Formations</a></li>
+                        <li><a href="#process">Processus</a></li>
+                        <li><a href="#gallery">Galerie</a></li>
+                        <li><a href="#testimonials">Témoignages</a></li>
+                        <li><a href="#blog">Conseils</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Nos formations</h3>
+                    <ul>
+                        <li><a href="#">Conduite accélérée</a></li>
+                        <li><a href="#">Conduite normale</a></li>
+                        <li><a href="#">Recyclage</a></li>
+                        <li><a href="#">Sécurité routière</a></li>
+                        <li><a href="#">Entretien auto</a></li>
+                        <li><a href="#">Diagnostic électronique</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact</h3>
+                    <ul>
+                        <li><i class="fas fa-phone-alt"></i> +243 898943310</li>
+                        <li><i class="fas fa-envelope"></i> info@autoecole-esmicom.cd</li>
+                        <li><i class="fas fa-map-marker-alt"></i> 3 sites à Kinshasa</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 AUTOÉCOLE ESMICOM. Tous droits réservés.</p>
+                 <p>DAVID MAKOBO</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Button -->
+    <a href="https://wa.me/243898943310" class="whatsapp-btn" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Back to Top Button -->
+    <a href="#home" class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <!-- Image Modal -->
+    <div class="modal" id="imageModal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal()">&times;</span>
+            <img src="" alt="" class="modal-img" id="modalImage">
+        </div>
+    </div>
+
+    <script>
+        // Mobile Navigation
+        const hamburger = document.getElementById('hamburger');
+        const navLinks = document.getElementById('navLinks');
+        
+        hamburger.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+            hamburger.classList.toggle('active');
+        });
+        
+        // Close mobile menu when clicking on a link
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('active');
+                hamburger.classList.remove('active');
+            });
+        });
+        
+        // Sticky Header
+        window.addEventListener('scroll', () => {
+            const header = document.getElementById('header');
+            header.classList.toggle('scrolled', window.scrollY > 50);
+            
+            // Back to top button
+            const backToTop = document.getElementById('backToTop');
+            backToTop.classList.toggle('active', window.scrollY > 300);
+        });
+        
+        // Smooth Scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+                
+                window.scrollTo({
+                    top: targetElement.offsetTop - 80,
+                    behavior: 'smooth'
+                });
+            });
+        });
+        
+        // Image Modal
+        function openModal(imageSrc) {
+            const modal = document.getElementById('imageModal');
+            const modalImg = document.getElementById('modalImage');
+            
+            modal.classList.add('open');
+            modalImg.src = imageSrc;
+        }
+        
+        function closeModal() {
+            document.getElementById('imageModal').classList.remove('open');
+        }
+        
+        // Close modal when clicking outside the image
+        window.addEventListener('click', (e) => {
+            const modal = document.getElementById('imageModal');
+            if (e.target === modal) {
+                closeModal();
+            }
+        });
+        
+        // Form Submission
+        const contactForm = document.getElementById('contactForm');
+        contactForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            
+            // Here you would normally send the form data to a server
+            alert('Merci pour votre message! Nous vous contacterons bientôt.');
+            contactForm.reset();
+        });
+        
+        // Animation on Scroll
+        function animateOnScroll() {
+            const elements = document.querySelectorAll('.course-card, .testimonial-card, .blog-card, .step');
+            
+            elements.forEach(element => {
+                const elementPosition = element.getBoundingClientRect().top;
+                const screenPosition = window.innerHeight / 1.3;
+                
+                if (elementPosition < screenPosition) {
+                    element.style.opacity = '1';
+                    element.style.transform = 'translateY(0)';
+                }
+            });
+        }
+        
+        // Set initial state for animated elements
+        document.querySelectorAll('.course-card, .testimonial-card, .blog-card, .step').forEach(element => {
+            element.style.opacity = '0';
+            element.style.transform = 'translateY(20px)';
+            element.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+        });
+        
+        window.addEventListener('scroll', animateOnScroll);
+        window.addEventListener('load', animateOnScroll);
+    </script>
+</body>
+</html>
